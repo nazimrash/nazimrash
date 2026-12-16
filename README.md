@@ -47,7 +47,7 @@ I turn messy data into clear analysis, useful dashboards, and practical software
 
 <div align="center">
 
-![Nazim's GitHub activity](https://github-readme-stats.vercel.app/api?username=nazimrash&show_icons=true&hide_border=true&theme=transparent)
+![Nazim's GitHub activity](https://github-readme-stats.vercel.app/api?username=nazimrash&show_icons=true&hide_border=true&hide_rank=true&theme=default)
 
 </div>
 
