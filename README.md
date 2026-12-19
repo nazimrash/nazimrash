@@ -39,10 +39,6 @@ I turn messy data into clear analysis, useful dashboards, and practical software
 | [Sales Data Analyzer](https://github.com/nazimrash/sales-data-analyzer) | Analysed CSV sales data and generated revenue summaries and charts. | Python, pandas, Matplotlib |
 | [CSV Data Cleaner](https://github.com/nazimrash/csv-data-cleaner) | Automated common CSV cleanup tasks such as duplicate removal and missing-value handling. | Python, pandas |
 
-### A look at the retail dashboard
-
-[![Sales dashboard preview](https://raw.githubusercontent.com/nazimrash/online-retail-analysis/main/docs/screenshots/sales-dashboard.png)](https://github.com/nazimrash/online-retail-analysis)
-
 ## 📊 GitHub Stats
 
 <p align="center">
