@@ -43,18 +43,21 @@ I turn messy data into clear analysis, useful dashboards, and practical software
 
 [![Sales dashboard preview](https://raw.githubusercontent.com/nazimrash/online-retail-analysis/main/docs/screenshots/sales-dashboard.png)](https://github.com/nazimrash/online-retail-analysis)
 
-## GitHub activity
+## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nazimrash&theme=tokyonight" alt="GitHub stats" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nazimrash&theme=tokyonight" alt="Repositories by language" height="170">
+</p>
 
-![Nazim's GitHub activity](https://github-readme-stats.vercel.app/api?username=nazimrash&show_icons=true&hide_border=true&hide_rank=true&theme=default)
-
-</div>
-
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nazimrash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+</p>
 
 <div align="center">
 
 **Thanks for visiting.** Explore the projects above for code, methods, screenshots, and limitations.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" alt="" width="100%">
 
 </div>
