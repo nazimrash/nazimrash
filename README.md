@@ -33,6 +33,7 @@ I turn messy data into clear analysis, useful dashboards, and practical software
 
 | Project | What I worked on | Tools |
 | --- | --- | --- |
+| [Malaysia on the Move](https://github.com/nazimrash/malaysia-on-the-move) | Built an interactive dashboard to compare weekday and weekend ridership across 12 Malaysian rail and bus services from 2024 to 2026. | Python, pandas, Tableau, JavaScript |
 | [Online Retail Sales & Customer Retention Analysis](https://github.com/nazimrash/online-retail-analysis) | Built a reproducible pipeline and interactive dashboard for sales, customer behaviour, and data quality using 541,909 source rows. | Python, pandas, SQL, SQLite, Streamlit, Plotly |
 | [Telco Customer Churn Analysis](https://github.com/nazimrash/telco-churn-analysis-sas) | Led the group project and contributed the business context, attribute identification, and categorical exploration. The repository documents the team's combined SAS workflow. | SAS Studio |
 | [Hospital Management System](https://github.com/nazimrash/java-hospital-management-system) | Developed the Admin Staff module and contributed integration testing and documentation in a four-person desktop application project. | Java, Swing |
